@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/storaged-project/libbytesize"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libbytesize",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libbytesize"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e1514331c937a0f86c67573d26d1903c80de8e88981494f45a438028d610e3c3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5b303d0c9f864ff7cc7a0f87bf95dd82e41be53c0c250ef825e1d5d0a907497c"
+        }
+      ],
+      "purl": "pkg:rpm/libbytesize@2.12-1",
+      "type": "library",
+      "version": "2.12-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8356bac2cafd2f31f39bf1ad373cef8448cab08b817aeaee5c526d54e81c3c5a"
+        }
+      ],
+      "name": "libbytesize-2.12.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/storaged-project/libbytesize/releases/download/2.12/libbytesize-2.12.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libbytesize-2.12.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/storaged-project/libbytesize"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libbytesize",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libbytesize"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e1514331c937a0f86c67573d26d1903c80de8e88981494f45a438028d610e3c3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5b303d0c9f864ff7cc7a0f87bf95dd82e41be53c0c250ef825e1d5d0a907497c"
+        }
+      ],
+      "purl": "pkg:rpm/libbytesize@2.12-1",
+      "type": "library",
+      "version": "2.12-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

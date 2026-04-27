@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libbytesize-2.12.tar.gz",
+      "gost12": "a4b4205f055d1b2058dc4f301527f3be6aee4baaaab06875f89902159e6d438d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libbytesize-2.12.tar.gz",
+      "remote_url": "https://github.com/storaged-project/libbytesize/releases/download/2.12/libbytesize-2.12.tar.gz",
+      "sha256": "8356bac2cafd2f31f39bf1ad373cef8448cab08b817aeaee5c526d54e81c3c5a",
+      "size": 472481,
+      "token": "https://github.com/storaged-project/libbytesize/releases/download/2.12/libbytesize-2.12.tar.gz",
+      "wanted": "libbytesize-2.12.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libbytesize",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.12-1",
+    "name": "libbytesize",
+    "release": "1",
+    "version": "2.12"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libbytesize.spec",
+    "gost12": "d93065e5c8c2bfea0880eb381f86fe4982a5fa9186beafd01a00a726f5badfdd",
+    "preprocessed_sha256": "8ec7de655ae4fc722373a8105fb77056766949eb056720fecd1fed5da7a99820",
+    "sha256": "e1514331c937a0f86c67573d26d1903c80de8e88981494f45a438028d610e3c3"
+  }
+}

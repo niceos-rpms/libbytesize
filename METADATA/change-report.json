@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libbytesize",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.12-1",
+        "old": "2.12-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libbytesize",
+        "old": "libbytesize"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.12",
+        "old": "2.12"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libbytesize-2.12.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "e1514331c937a0f86c67573d26d1903c80de8e88981494f45a438028d610e3c3",
+      "exists_in_core": true,
+      "new_sha256": "e1514331c937a0f86c67573d26d1903c80de8e88981494f45a438028d610e3c3",
+      "old_lock_sha256": "e1514331c937a0f86c67573d26d1903c80de8e88981494f45a438028d610e3c3"
+    },
+    "spec_file": "libbytesize.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libbytesize",
+  "run_id": "20260427T175349Z"
+}
